@@ -190,3 +190,5 @@ STAZE stores fallback emergency scenarios in `localStorage`. If AI or network ac
 ## Safety note
 
 STAZE is an emergency guidance assistant, not a replacement for professional medical care. In a real emergency, call local emergency services immediately.
+
+Built by TEAM XTRA
